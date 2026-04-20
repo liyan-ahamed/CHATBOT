@@ -1,0 +1,96 @@
+Academic Guide – Semester 4
+
+----------------------------------------
+Subjects Offered
+
+1. Data Structures
+Instructor: Dr. Rajesh Kumar
+Classes: Monday, Wednesday, Friday (10:00 AM - 11:00 AM)
+Syllabus Topics:
+- Arrays and Linked Lists
+- Stacks and Queues
+- Trees and Graphs
+- Sorting Algorithms
+Exam Date: 15 April 2026
+Assignment Deadline: 10 April 2026
+Project Submission: 12 April 2026
+
+----------------------------------------
+
+2. Operating Systems
+Instructor: Dr. Priya Sharma
+Classes: Tuesday, Thursday (11:00 AM - 12:30 PM)
+Syllabus Topics:
+- Process Management
+- Memory Management
+- File Systems
+- Deadlocks
+Exam Date: 20 April 2026
+Assignment Deadline: 12 April 2026
+Project Submission: 15 April 2026
+
+----------------------------------------
+
+3. Database Management Systems
+Instructor: Prof. Anil Verma
+Classes: Monday, Wednesday (1:00 PM - 2:30 PM)
+Syllabus Topics:
+- ER Models
+- SQL Queries
+- Normalization
+- Transactions
+Exam Date: 18 April 2026
+Assignment Deadline: 13 April 2026
+Project Submission: 16 April 2026
+
+----------------------------------------
+
+4. Computer Networks
+Instructor: Dr. Sneha Iyer
+Classes: Tuesday, Friday (2:00 PM - 3:30 PM)
+Syllabus Topics:
+- OSI Model
+- TCP/IP
+- Routing Protocols
+- Network Security
+Exam Date: 22 April 2026
+Assignment Deadline: 14 April 2026
+Project Submission: 18 April 2026
+
+----------------------------------------
+
+5. Mathematics IV
+Instructor: Prof. Arun Nair
+Classes: Monday to Friday (9:00 AM - 10:00 AM)
+Syllabus Topics:
+- Linear Algebra
+- Probability and Statistics
+- Differential Equations
+- Numerical Methods
+Exam Date: 10 April 2026
+Assignment Deadline: 5 April 2026
+Project Submission: 8 April 2026
+
+----------------------------------------
+
+General Academic Information
+
+Semester Start Date: 1 February 2026
+Semester End Date: 30 April 2026
+
+Attendance Requirement:
+- Minimum 75% attendance is required to appear for exams.
+
+Grading System:
+- A: 90–100
+- B: 75–89
+- C: 60–74
+- D: 50–59
+- F: Below 50
+
+Contact Information:
+- Academic Office Email: academic@college.edu
+- Phone: +91-9876543210
+
+Office Hours:
+- Monday to Friday: 9:00 AM – 4:00 PM
